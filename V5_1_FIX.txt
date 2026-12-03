@@ -1,0 +1,8 @@
+V5.1 rendering fix
+- CPU raster map background uploaded as ordinary texture; no RenderTexture batch.
+- Congestion overlay uses oriented rectangles, periodic batch flushes and viewport culling.
+- Flush at render mode boundaries; simplified signal shapes.
+- OSM fetch includes closed building footprints; water and parks retained. Multipolygon relations are not supported.
+- Finite coordinate/road geometry validation. Existing hanoi.map remains compatible.
+- Simulation steps and update.cl unchanged.
+Validation: Linux CPU Release build PASS; demo.map 100 ticks, density 30, seq and omp4 both 191 vehicles, 14409 moves, checksum 3893156058242126356. CPU raster unit test PASS. Windows Raylib GUI and GPU not run here. Original cause of diagonal artifacts not confirmed.

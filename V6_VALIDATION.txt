@@ -1,0 +1,4 @@
+V6 CPU-only Release validation
+seq: 660 cells, 191/191 vehicles, 14409 moves, hash 3893156058242126356
+omp 6: 660 cells, 191/191 vehicles, 14409 moves, hash 3893156058242126356
+GUI and OpenCL not tested.
